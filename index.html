@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaibhav Singh | AI/ML Developer</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dark-theme">
+    <!-- Animated Background Gradient -->
+    <div class="animated-bg"></div>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Cursor Glow Effect -->
+    <div id="cursor-glow"></div>
+
+    <!-- Animated Loading Screen -->
+    <div id="loader">
+        <div class="spinner"></div>
+        <p>Loading Intelligence...</p>
+    </div>
+
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar glass-effect">
+        <div class="nav-content">
+            <a href="#home" class="logo">
+                <span class="gradient-text">Vaibhav Singh</span>
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="hero-content reveal">
+                <h3 class="greeting">Hello, world! I am</h3>
+                <h1 class="name">Vaibhav Singh</h1>
+                <h2 class="title">B.Tech (AI & ML)</h2>
+                <div class="typing-container">
+                    <span id="typed-text"></span>
+                </div>
+                <p class="subtitle">AI/ML Developer | Machine Learning Enthusiast | Problem Solver</p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+
+                <!-- Professional Photo -->
+                <div class="profile-photo-container glow-effect">
+                    <img src="assets/profile/media__1773410938406.jpg" alt="Vaibhav Singh" class="profile-photo">
+                </div>
+            </div>
+            <a href="#about" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about section">
+            <div class="section-title reveal">
+                <h2>About <span class="gradient-text">Me</span></h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content grid-2 show-on-scroll">
+                <div class="about-text glass-card">
+                    <p>
+                        I am an Artificial Intelligence and Machine Learning student with a deep passion for building
+                        intelligent systems.
+                        My journey revolves around turning data into actionable insights and deploying models that solve
+                        real-world problems.
+                        From natural language processing to computer vision, I am constantly exploring the boundaries of
+                        modern AI.
+                    </p>
+                    <p>
+                        Whether it's optimizing complex database queries or architecting neural networks, I thrive at
+                        the intersection
+                        of software engineering and data science. Let's build the future together!
+                    </p>
+                </div>
+                <div class="skills-container glass-card">
+                    <h3>Core Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item"><i class="fas fa-brain"></i> Machine Learning</div>
+                        <div class="skill-item"><i class="fas fa-network-wired"></i> Deep Learning</div>
+                        <div class="skill-item"><i class="fab fa-python"></i> Python</div>
+                        <div class="skill-item"><i class="fab fa-java"></i> Java</div>
+                        <div class="skill-item"><i class="fas fa-mobile-alt"></i> Flutter</div>
+                        <div class="skill-item"><i class="fas fa-cubes"></i> TensorFlow</div>
+                        <div class="skill-item"><i class="fas fa-eye"></i> OpenCV</div>
+                        <div class="skill-item"><i class="fas fa-database"></i> SQL</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section (Timeline) -->
+        <section id="experience" class="experience section">
+            <div class="section-title reveal">
+                <h2>Professional <span class="gradient-text">Experience</span></h2>
+                <div class="underline"></div>
+            </div>
+            <div class="timeline show-on-scroll">
+                <div class="timeline-line"></div>
+                <div class="timeline-progress" id="timeline-progress"></div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot glow-effect"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 class="timeline-title">Machine Learning Trainee</h3>
+                        <h4 class="timeline-company">IIIT Allahabad</h4>
+                        <span class="timeline-date"><i class="far fa-calendar-alt"></i> Selected Duration</span>
+                        <ul class="timeline-details">
+                            <li>Built a fake news detection model using advanced NLP preprocessing and feature
+                                vectorization techniques.</li>
+                            <li>Achieved an outstanding <strong>96% accuracy</strong> with strong precision, recall, and
+                                F1-score across diverse datasets.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot glow-effect"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 class="timeline-title">Software Development Intern</h3>
+                        <h4 class="timeline-company">Bluestock Fintech</h4>
+                        <span class="timeline-date"><i class="far fa-calendar-alt"></i> Selected Duration</span>
+                        <ul class="timeline-details">
+                            <li>Successfully reduced overall SQL database latency by <strong>40%</strong> through query
+                                optimization and indexing.</li>
+                            <li>Improved system throughput and scalability to handle peak loads.</li>
+                            <li>Collaborated within a 5-member development squad to resolve critical frontend
+                                integration and database integrity issues.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="section-title reveal">
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="projects-grid show-on-scroll">
+                <!-- Project 1 -->
+                <div class="project-card glass-card hover-tilt">
+                    <div class="project-content">
+                        <h3>Sign Language Recognition</h3>
+                        <p>Real-time translation of Indian Sign Language directly into understandable text using deep
+                            learning and mobile deployment.</p>
+                        <div class="tech-stack">
+                            <span>Flutter</span>
+                            <span>TensorFlow</span>
+                            <span>OpenCV</span>
+                        </div>
+                        <p class="highlight-stat">Achieved 75%+ accuracy in live tests.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/vaibhavs0405" target="_blank" rel="noopener noreferrer"
+                                class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card hover-tilt">
+                    <div class="project-content">
+                        <h3>Spam Mail Detection</h3>
+                        <p>Robust machine learning classifier that accurately filters out malicious and unwanted emails.
+                        </p>
+                        <div class="tech-stack">
+                            <span>NLP</span>
+                            <span>TF-IDF</span>
+                            <span>Logistic Regression</span>
+                        </div>
+                        <p class="highlight-stat">Trained on 10k+ emails with 95%+ accuracy.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/vaibhavs0405" target="_blank" rel="noopener noreferrer"
+                                class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card hover-tilt">
+                    <div class="project-content">
+                        <h3>Fake News Prediction</h3>
+                        <p>Automated verification system analyzing textual context to determine the authenticity of news
+                            articles.</p>
+                        <div class="tech-stack">
+                            <span>NLP</span>
+                            <span>Scikit-Learn</span>
+                            <span>Feature Selection</span>
+                        </div>
+                        <p class="highlight-stat">Achieved 96% validation accuracy.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/vaibhavs0405" target="_blank" rel="noopener noreferrer"
+                                class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card hover-tilt">
+                    <div class="project-content">
+                        <h3>Sorting Visualizer</h3>
+                        <p>An interactive, educational tool to visually demonstrate how various sorting algorithms
+                            manipulate arrays in real-time.</p>
+                        <div class="tech-stack">
+                            <span>Java</span>
+                            <span>Swing/AWT</span>
+                            <span>Algorithms</span>
+                        </div>
+                        <p class="highlight-stat">Features dynamic, adjustable animation speeds.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/vaibhavs0405" target="_blank" rel="noopener noreferrer"
+                                class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Certifications -->
+        <section id="achievements" class="achievements section">
+            <div class="section-title reveal">
+                <h2><span class="gradient-text">Achievements</span> & Certifications</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="achievements-container show-on-scroll">
+
+                <div class="achievement-card glass-card">
+                    <div class="ach-icon"><i class="fab fa-amazon"></i></div>
+                    <div class="ach-text">
+                        <h3>Amazon ML Summer School 2025</h3>
+                        <p>Successfully selected and ranked in the <strong>Top 4.3%</strong> among 70,000+ national
+                            applicants.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card glass-card">
+                    <div class="ach-icon"><i class="fas fa-shopping-cart"></i></div>
+                    <div class="ach-text">
+                        <h3>Flipkart GRiD 7.0</h3>
+                        <p>Advanced to the National-Level Semi-Finals representing top-tier problem solving.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card glass-card">
+                    <div class="ach-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="ach-text">
+                        <h3>DevFest 2023 Technical Quiz</h3>
+                        <p>Secured <strong>3rd Place</strong> at the GDG Prayagraj technical challenge.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Certifications Gallery -->
+            <div class="certifications-gallery glass-card show-on-scroll mt-4">
+                <h3><i class="fas fa-certificate"></i> Verified Certifications</h3>
+                <div class="carousel-container">
+                    <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <div class="certs-carousel" id="certsCarousel">
+                        <img src="assets/certs/media__1773410337108.jpg" alt="Certificate 1"
+                            class="cert-image hover-tilt">
+                        <img src="assets/certs/media__1773410337166.jpg" alt="Certificate 2"
+                            class="cert-image hover-tilt">
+                        <img src="assets/certs/media__1773410337322.jpg" alt="Certificate 3"
+                            class="cert-image hover-tilt">
+                        <img src="assets/certs/media__1773410337330.jpg" alt="Certificate 4"
+                            class="cert-image hover-tilt">
+                        <img src="assets/certs/media__1773410920899.jpg" alt="Certificate 5"
+                            class="cert-image hover-tilt">
+                        <img src="assets/certs/media__1773410931755.jpg" alt="Certificate 6"
+                            class="cert-image hover-tilt">
+                    </div>
+                    <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="section-title reveal">
+                <h2>Get In <span class="gradient-text">Touch</span></h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="contact-container show-on-scroll">
+                <div class="contact-info glass-card">
+                    <h3>Let's Connect</h3>
+                    <p>I'm currently open for new opportunities or collaborations. Whether you have a question or just
+                        want to say hi, I'll try my best to get back to you!</p>
+
+                    <div class="social-links-lg">
+                        <a href="https://www.linkedin.com/in/vaibhavsingh0405" target="_blank" rel="noopener noreferrer"
+                            class="social-btn glass-card hover-tilt">
+                            <i class="fab fa-linkedin-in"></i> LinkedIn
+                        </a>
+                        <a href="https://github.com/vaibhavs0405" target="_blank" rel="noopener noreferrer"
+                            class="social-btn glass-card hover-tilt">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="mailto:vaibhavs042003@gmail.com" class="social-btn glass-card hover-tilt">
+                            <i class="fas fa-envelope"></i> Email Me
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer glass-effect">
+        <div class="footer-content">
+            <div class="footer-logo">Vaibhav Singh | AI/ML Developer</div>
+            <p>&copy; 2026 Vaibhav Singh. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/vaibhavsingh0405" target="_blank" rel="noopener noreferrer"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/vaibhavs0405" target="_blank" rel="noopener noreferrer"><i
+                        class="fab fa-github"></i></a>
+                <a href="mailto:vaibhavs042003@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <!-- Typed.js -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <!-- Vanilla Tilt.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
